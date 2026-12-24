@@ -40,8 +40,8 @@ agriculture-crop-production-prediction/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/parekhmeet033/Intern_1.git
-cd Intern_1/agriculture-crop-production-prediction
+git clone https://github.com/parekhmeet033/agriculture-crop-production.git
+cd agriculture-crop-production/agriculture-crop-production-prediction
 ```
 
 ### 2. Install dependencies
