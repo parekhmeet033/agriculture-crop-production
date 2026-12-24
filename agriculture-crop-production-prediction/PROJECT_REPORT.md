@@ -213,6 +213,7 @@ model was trained on: Market, Variety, Grade, and Arrival Date.
   or old records, which limits prediction reliability for those specific
   inputs — tree-based models don't extrapolate well outside the ranges
   they were trained on for a given category.
+- **Evaluation limits:** The random 80/20 split mixes dates, and test metrics are used for model selection. The reported test results are not an independent estimate of future forecasting performance. For a future evaluation, use a chronological holdout and separate validation data for model selection.
 
 ## 11. Learnings
 
